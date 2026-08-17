@@ -1,10 +1,6 @@
 <?php
 defined('BASEPATH') OR exit('No direct script access allowed');
 
-/**
- * Auth_Controller
- * Semua controller yang butuh login (session aktif) meng-extend controller ini.
- */
 class Auth_Controller extends CI_Controller
 {
     protected $user;

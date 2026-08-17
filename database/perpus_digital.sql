@@ -19,7 +19,7 @@ CREATE TABLE `users` (
   UNIQUE KEY `username` (`username`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
--- Password default: admin123 (sudah di-hash dengan password_hash / bcrypt)
+-- Password default nya admin123 (sudah di-hash dengan password_hash / bcrypt)
 -- Hash di bawah ini valid untuk 'admin123'
 INSERT INTO `users` (`username`, `password`, `nama_lengkap`) VALUES
 ('admin', '$2y$10$iaFGoSq/DfoS3IYtNPisVOMzuIwH.g2EwSvNVpO4RE3ezPxNUaaWm', 'Administrator Perpustakaan');
